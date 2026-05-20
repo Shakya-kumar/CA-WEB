@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1f3a;
+  --gold: #c8a96b;
+  --charcoal: #1f2937;
+  --soft: #f5f7fa;
+  --line: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--charcoal);
+  background: #ffffff;
+  font-family: var(--font-inter), Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(200, 169, 107, 0.28);
+}
+
+a {
+  text-decoration: none;
+}
+
+.container-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding-block: clamp(72px, 9vw, 128px);
+}
+
+.eyebrow {
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.premium-shadow {
+  box-shadow: 0 22px 60px rgba(11, 31, 58, 0.08);
+}
+
+.navy-panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0)),
+    var(--navy);
+}
+
+.gold-rule {
+  position: relative;
+}
+
+.gold-rule::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 2px;
+  margin-top: 20px;
+  background: var(--gold);
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(rgba(11, 31, 58, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 31, 58, 0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
